@@ -1,0 +1,97 @@
+{
+  "theme": "dark",
+  "archetype": "5 (Luxury)",
+  "colors": {
+    "background": {
+      "primary": "#050505",
+      "secondary": "#111111",
+      "glass": "rgba(17, 17, 17, 0.6)"
+    },
+    "text": {
+      "primary": "#FFFFFF",
+      "secondary": "#A3A3A3",
+      "accent": "#D4AF37"
+    },
+    "brand": {
+      "gold": "#D4AF37",
+      "dark_red": "#7A1010",
+      "vivid_yellow": "#F7C00F"
+    },
+    "border": {
+      "subtle": "rgba(212, 175, 55, 0.15)",
+      "accent": "rgba(212, 175, 55, 0.4)"
+    }
+  },
+  "typography": {
+    "fonts": {
+      "heading": "Cormorant Garamond",
+      "body": "Outfit",
+      "mono": "JetBrains Mono"
+    },
+    "scale": {
+      "h1": "text-5xl sm:text-6xl tracking-tight leading-none",
+      "h2": "text-3xl sm:text-4xl tracking-tight leading-none",
+      "h3": "text-2xl tracking-tight",
+      "body": "text-base leading-relaxed",
+      "small": "text-sm uppercase tracking-[0.2em]"
+    }
+  },
+  "layout_and_spacing": {
+    "spacing_scale": "p-4, p-8, p-12, p-20, p-32",
+    "grid_system": "Bento Grid (Asymmetric, gap-8 to gap-12)",
+    "container_padding": "px-6 md:px-12 lg:px-24"
+  },
+  "components": {
+    "hero": {
+      "description": "Cinematic dark hero section with the 45 Detailing GVA logo prominently displayed. The Mercedes or Ducati image used as a background/side element with a dark gradient overlay.",
+      "overlay": "bg-gradient-to-r from-black/80 via-black/50 to-transparent",
+      "alignment": "Left-aligned content, generous negative space."
+    },
+    "pricing_tables": {
+      "description": "Bento grid style cards for AUTO and MOTO pricing formulas. Use glassmorphism or 1px subtle gold borders. High contrast for price and benefits.",
+      "styles": "bg-[#111111] border border-[#D4AF37]/20 rounded-lg p-8 hover:-translate-y-1 transition-transform"
+    },
+    "gallery": {
+      "description": "Before/After photo gallery showcasing detailing precision. Asymmetric masonry or bento layout.",
+      "styles": "overflow-hidden rounded-lg"
+    },
+    "download_section": {
+      "description": "Section for downloading the Business Card and Foldable Flyer. Distinct visual CTA cards.",
+      "styles": "bg-gradient-to-br from-[#1a1a1a] to-[#0a0a0a] border border-[#7A1010]/30 p-8 flex items-center justify-between"
+    },
+    "panoramic_placeholder": {
+      "description": "Placeholder for future HD panoramic setup. 'Coming Soon' overlay.",
+      "styles": "w-full h-[60vh] bg-[#111] flex items-center justify-center border border-dashed border-[#D4AF37]/30"
+    },
+    "header_navigation": {
+      "description": "Sticky glassmorphism header containing the logo, key links, and FR/EN language toggle.",
+      "styles": "fixed w-full top-0 z-50 backdrop-blur-xl bg-black/60 border-b border-white/10"
+    }
+  },
+  "media": {
+    "brand_assets": {
+      "logo": "https://customer-assets.emergentagent.com/job_04847171-d329-47c9-b34f-d761256834c7/artifacts/adjyw36n_Logo%2045%20De%CC%81tailling%20GVA.png",
+      "mercedes_car": "https://customer-assets.emergentagent.com/job_04847171-d329-47c9-b34f-d761256834c7/artifacts/splfw231_DSC09844-scaled-1.png",
+      "ducati_bike": "https://customer-assets.emergentagent.com/job_04847171-d329-47c9-b34f-d761256834c7/artifacts/k0mbycpl_Panigale%20jaune%20de%20profil.png"
+    },
+    "gallery_images": [
+      "https://images.pexels.com/photos/14231678/pexels-photo-14231678.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/3892898/pexels-photo-3892898.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/27692895/pexels-photo-27692895.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/17632108/pexels-photo-17632108.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    ]
+  },
+  "instructions_to_main_agent": [
+    "Use raw HTML/Tailwind for marketing layout structures.",
+    "Implement the instant FR/EN language switch using React state/context. Texts must be bilingual.",
+    "Design the pricing tables (AUTO and MOTO) using a luxury 'Bento' or multi-column grid approach. No generic Bootstrap columns.",
+    "AUTO pricing: Refresh, Optimum, Platinum. MOTO pricing: Entretien, Brillance, Protection, Renov+.",
+    "Include a 'Contact' section with Phone: +41 76 578 79 14, Email: 45detaillinggva@gmail.com, IG: @45detaillinggva.",
+    "For the downloadable Foldable Flyer (15x18 accordion 3-fold), design a visual representation of it (e.g., using CSS transforms or static visual of the folding sequence) and provide a download CTA.",
+    "For the downloadable Business Card, design a recto-verso visual and provide a download CTA.",
+    "Ensure all interactive elements have data-testid attributes.",
+    "Use framer-motion for high-end scroll effects and entry animations.",
+    "Ensure the hero section does NOT use pure black, but a rich charcoal/deep gradient.",
+    "Include lucide-react or @phosphor-icons/react for luxury, thin-line icons."
+  ]
+}
