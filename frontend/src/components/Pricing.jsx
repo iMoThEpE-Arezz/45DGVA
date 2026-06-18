@@ -57,8 +57,10 @@ const ComboCards = () => {
           <div
             key={c.id}
             data-testid={`combo-card-${c.id}`}
-            className={`hover-lift rounded-2xl p-7 gold-border ${
-              i === 1 ? "bg-[var(--c-gold)]/[0.06]" : "bg-[var(--c-bg-3)]"
+            className={`hover-lift rounded-2xl p-7 border ${
+              i === 1
+                ? "bg-gradient-to-b from-[var(--c-gold)]/15 to-[var(--c-bg-3)] border-[var(--c-gold)]/60 shadow-[0_24px_60px_-24px_rgba(212,175,55,0.4)]"
+                : "bg-[var(--c-bg-3)] border-[var(--c-gold)]/25 shadow-[0_18px_50px_-30px_rgba(0,0,0,0.9)]"
             }`}
           >
             <p className="font-display text-2xl text-white">{c.name}</p>
@@ -138,11 +140,13 @@ export const Pricing = () => {
                   {t.pricing.exterior}
                 </SubTab>
               </div>
-              <PriceMatrix
-                tiers={autoFormulas[autoPart].tiers}
-                rows={autoFormulas[autoPart].rows}
-                highlight={1}
-              />
+              <div className="rounded-3xl border border-[var(--c-gold)]/30 bg-gradient-to-b from-[var(--c-bg-3)]/80 to-[var(--c-bg)] p-4 md:p-7 shadow-[0_40px_100px_-40px_rgba(0,0,0,0.9)]">
+                <PriceMatrix
+                  tiers={autoFormulas[autoPart].tiers}
+                  rows={autoFormulas[autoPart].rows}
+                  highlight={1}
+                />
+              </div>
               <p className="flex items-center gap-2 mt-5 text-xs text-neutral-500">
                 <Info size={14} className="text-[var(--c-gold)]" /> {t.pricing.autoNote}
               </p>
@@ -159,7 +163,9 @@ export const Pricing = () => {
               <p className="text-center font-mono text-xs uppercase tracking-[0.25em] text-neutral-500 mb-7">
                 {t.pricing.motoTypes}
               </p>
-              <PriceMatrix tiers={motoFormula.tiers} rows={motoFormula.rows} highlight={2} />
+              <div className="rounded-3xl border border-[var(--c-gold)]/30 bg-gradient-to-b from-[var(--c-bg-3)]/80 to-[var(--c-bg)] p-4 md:p-7 shadow-[0_40px_100px_-40px_rgba(0,0,0,0.9)]">
+                <PriceMatrix tiers={motoFormula.tiers} rows={motoFormula.rows} highlight={2} />
+              </div>
               <p className="flex items-center gap-2 mt-5 text-xs text-neutral-500">
                 <Info size={14} className="text-[var(--c-gold)]" /> {t.pricing.motoNote}
               </p>

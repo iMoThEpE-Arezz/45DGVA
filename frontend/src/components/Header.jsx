@@ -34,12 +34,20 @@ export const Header = () => {
         scrolled ? "backdrop-blur-xl bg-black/70 border-b border-white/5" : "bg-transparent"
       }`}
     >
-      <div className="max-w-7xl mx-auto px-6 md:px-10 h-20 flex items-center justify-between">
-        <button onClick={() => go("top")} data-testid="logo-home" className="flex items-center gap-3 no-tap">
-          <img src={ASSETS.logo} alt="45 Detailing GVA" className="h-12 w-auto" />
-          <div className="hidden sm:block leading-tight text-left">
-            <p className="font-display text-xl gold-text font-semibold">45 Detailing</p>
-            <p className="overline text-[0.55rem] tracking-[0.3em]">GVA · Genève</p>
+      <div className={`max-w-7xl mx-auto px-6 md:px-10 flex items-center justify-between transition-all duration-500 ${scrolled ? "h-20 md:h-24" : "h-24 md:h-28"}`}>
+        <button onClick={() => go("top")} data-testid="logo-home" className="flex items-center gap-3 md:gap-4 no-tap group">
+          <img
+            src={ASSETS.logo}
+            alt="45 Detailling Geneva"
+            className={`w-auto transition-all duration-500 drop-shadow-[0_4px_16px_rgba(212,175,55,0.25)] group-hover:drop-shadow-[0_6px_22px_rgba(212,175,55,0.45)] ${scrolled ? "h-14 md:h-16" : "h-16 md:h-20"}`}
+          />
+          <div className="leading-none text-left">
+            <p className="font-display gold-text font-semibold text-2xl sm:text-3xl md:text-[2rem] tracking-tight">
+              45 Detailling
+            </p>
+            <p className="overline text-[0.55rem] sm:text-[0.65rem] tracking-[0.42em] mt-1.5">
+              Geneva · Genève
+            </p>
           </div>
         </button>
 

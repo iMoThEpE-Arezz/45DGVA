@@ -35,5 +35,10 @@ Premium bilingual (FR/EN) landing page for "45 Detailing GVA" (Geneva) — a mob
 - P2: SEO meta/OpenGraph + favicon using the brand logo.
 - P2: Generate flyer/card as print-ready PDF (currently high-quality PNG per user choice).
 
+## Iteration (2026-06-18, r2)
+- Header: larger logo + stylized gold "45 Detailling / Geneva · Genève" wordmark.
+- Pricing: higher-contrast framed panels, gradient highlighted tiers, stronger borders/shadows, more visual dynamism.
+- Médias section simplified: removed card/flyer visual previews — now compact downloadable links only (PNG export retained via hidden capture nodes).
+
 ## Notes
 - No auth, no DB usage. Pricing matrix inclusion flags are a business-sensible interpretation of the provided PDFs (higher tier = cumulative inclusions).

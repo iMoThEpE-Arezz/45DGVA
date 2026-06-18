@@ -8,7 +8,7 @@ export const PriceMatrix = ({ tiers, rows, highlight }) => {
   const onBook = () => document.getElementById("contact")?.scrollIntoView({ behavior: "smooth" });
 
   return (
-    <div className="overflow-x-auto -mx-6 px-6 md:mx-0 md:px-0">
+    <div className="overflow-x-auto pb-1">
       <div className="min-w-[640px]">
         {/* header */}
         <div
@@ -24,15 +24,15 @@ export const PriceMatrix = ({ tiers, rows, highlight }) => {
             <div
               key={tier.id}
               data-testid={`tier-head-${tier.id}`}
-              className={`rounded-t-2xl px-5 pt-6 pb-5 text-center border-x border-t ${
+              className={`rounded-t-2xl px-5 pt-6 pb-5 text-center border-x border-t transition-colors ${
                 highlight === i
-                  ? "bg-[var(--c-gold)]/[0.08] border-[var(--c-gold)]/40"
-                  : "bg-[var(--c-bg-3)] border-white/5"
+                  ? "bg-gradient-to-b from-[var(--c-gold)]/20 to-[var(--c-gold)]/5 border-[var(--c-gold)]/70 shadow-[0_-8px_40px_-12px_rgba(212,175,55,0.5)]"
+                  : "bg-[var(--c-bg-3)] border-[var(--c-gold)]/20"
               }`}
             >
               {highlight === i && (
-                <span className="inline-block mb-2 text-[0.6rem] font-mono uppercase tracking-widest text-[var(--c-gold)]">
-                  ★
+                <span className="inline-block mb-2 text-[0.55rem] font-mono uppercase tracking-[0.25em] px-2.5 py-1 rounded-full bg-[var(--c-gold)] text-black font-bold">
+                  ★ Top
                 </span>
               )}
               <p className="font-display text-2xl text-white">{tier.name}</p>
@@ -53,18 +53,18 @@ export const PriceMatrix = ({ tiers, rows, highlight }) => {
               className="grid gap-3 items-center"
               style={{ gridTemplateColumns: `minmax(220px,1.4fr) repeat(${tiers.length}, 1fr)` }}
             >
-              <div className="py-3.5 pr-4 text-sm text-neutral-300 border-b border-white/5">
+              <div className="py-3.5 pr-4 text-sm text-neutral-200 border-b border-white/10 font-medium">
                 {row[lang]}
               </div>
               {tiers.map((tier, ti) => (
                 <div
                   key={tier.id}
-                  className={`py-3.5 flex justify-center border-b border-x ${
-                    highlight === ti ? "bg-[var(--c-gold)]/[0.05] border-[var(--c-gold)]/20" : "border-white/5"
+                  className={`py-3.5 flex justify-center border-b border-x transition-colors ${
+                    highlight === ti ? "bg-[var(--c-gold)]/[0.09] border-[var(--c-gold)]/40" : "border-[var(--c-gold)]/10"
                   }`}
                 >
                   {row.inc[ti] ? (
-                    <Check size={17} className="text-[var(--c-gold)]" />
+                    <Check size={17} className="text-[var(--c-gold)]" strokeWidth={2.5} />
                   ) : (
                     <Minus size={15} className="text-neutral-700" />
                   )}
@@ -84,7 +84,9 @@ export const PriceMatrix = ({ tiers, rows, highlight }) => {
             <div
               key={tier.id}
               className={`px-3 pt-5 pb-6 rounded-b-2xl border-x border-b ${
-                highlight === ti ? "bg-[var(--c-gold)]/[0.08] border-[var(--c-gold)]/40" : "bg-[var(--c-bg-3)] border-white/5"
+                highlight === ti
+                  ? "bg-gradient-to-b from-[var(--c-gold)]/5 to-[var(--c-gold)]/15 border-[var(--c-gold)]/70 shadow-[0_18px_40px_-18px_rgba(212,175,55,0.5)]"
+                  : "bg-[var(--c-bg-3)] border-[var(--c-gold)]/20"
               }`}
             >
               <button
