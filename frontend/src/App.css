@@ -1,34 +1,93 @@
-.App-logo {
-    height: 40vmin;
-    pointer-events: none;
+:root {
+  --c-bg: #050505;
+  --c-bg-2: #0d0d0e;
+  --c-bg-3: #141416;
+  --c-gold: #d4af37;
+  --c-gold-soft: #e8cd7a;
+  --c-red: #7a1010;
+  --c-red-bright: #a31515;
+  --c-yellow: #f7c00f;
+  --c-text: #f5f3ee;
+  --c-text-dim: #9a968d;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-    .App-logo {
-        animation: App-logo-spin infinite 20s linear;
-    }
+* {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
 }
 
-.App-header {
-    background-color: #0f0f10;
-    min-height: 100vh;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    font-size: calc(10px + 2vmin);
-    color: white;
+body {
+  margin: 0;
+  background: var(--c-bg);
+  color: var(--c-text);
+  font-family: "Outfit", sans-serif;
 }
 
-.App-link {
-    color: #61dafb;
+.App {
+  background: var(--c-bg);
+  min-height: 100vh;
+  overflow-x: hidden;
 }
 
-@keyframes App-logo-spin {
-    from {
-        transform: rotate(0deg);
-    }
-    to {
-        transform: rotate(360deg);
-    }
+.font-display { font-family: "Cormorant Garamond", serif; }
+.font-body { font-family: "Outfit", sans-serif; }
+.font-mono { font-family: "JetBrains Mono", monospace; }
+
+.gold-text {
+  background: linear-gradient(180deg, #f6e6a8 0%, #d4af37 45%, #9c7a1e 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: transparent;
+}
+
+.gold-border { border: 1px solid rgba(212, 175, 55, 0.25); }
+
+.overline {
+  font-family: "JetBrains Mono", monospace;
+  text-transform: uppercase;
+  letter-spacing: 0.32em;
+  font-size: 0.7rem;
+  color: var(--c-gold);
+}
+
+.grain::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='3'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.5'/%3E%3C/svg%3E");
+  opacity: 0.04;
+  pointer-events: none;
+  mix-blend-mode: overlay;
+  z-index: 1;
+}
+
+::-webkit-scrollbar { width: 10px; }
+::-webkit-scrollbar-track { background: #0a0a0a; }
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(#d4af37, #7a1010);
+  border-radius: 10px;
+}
+
+::selection { background: var(--c-gold); color: #000; }
+
+.radial-glow {
+  background: radial-gradient(circle at 50% 50%, rgba(247, 192, 15, 0.18), transparent 60%);
+}
+
+.shimmer-line {
+  background: linear-gradient(90deg, transparent, rgba(212, 175, 55, 0.6), transparent);
+}
+
+.fold-line { border-left: 1px dashed rgba(212, 175, 55, 0.45); }
+
+.no-tap { -webkit-tap-highlight-color: transparent; }
+
+.hover-lift {
+  transition: transform 0.4s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.4s ease, border-color 0.4s ease;
+}
+.hover-lift:hover {
+  transform: translateY(-6px);
+  border-color: rgba(212, 175, 55, 0.5);
+  box-shadow: 0 24px 60px -20px rgba(212, 175, 55, 0.25);
 }
